@@ -1,6 +1,6 @@
 // Service worker : garde l'appli en mémoire pour qu'elle fonctionne sans connexion.
 const CACHE = 'clavier4-v2';
-const BASE = ['./', 'clavier_4.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
+const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
   'tesseract/tesseract.min.js', 'tesseract/worker.min.js', 'mots.txt', 'personnes.txt'];
 
 self.addEventListener('install', e => {
